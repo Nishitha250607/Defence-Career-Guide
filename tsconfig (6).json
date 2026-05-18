@@ -1,0 +1,163 @@
+import { Shield, BookOpen, Target, Crosshair } from "lucide-react";
+
+export const booksData = [
+  {
+    id: "b1",
+    title: "Pathfinder for NDA & NA Entrance Examination",
+    author: "Arihant Experts",
+    price: 650,
+    rating: 4.8,
+    category: "NDA",
+    description: "Comprehensive guide covering Mathematics and General Ability Test for National Defence Academy.",
+    image: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b2",
+    title: "CDS Combined Defence Services Examination",
+    author: "R.S. Aggarwal",
+    price: 540,
+    rating: 4.6,
+    category: "CDS",
+    description: "Detailed coverage of English, GK, and Elementary Mathematics for CDS aspirants.",
+    image: "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b3",
+    title: "SSB Interview: The Complete Guide",
+    author: "Dr. N.K. Natarajan",
+    price: 450,
+    rating: 4.9,
+    category: "SSB",
+    description: "Master the 5-day Service Selection Board process with real examples and psychological tips.",
+    image: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b4",
+    title: "AFCAT (Air Force Common Admission Test)",
+    author: "Disha Experts",
+    price: 499,
+    rating: 4.5,
+    category: "AFCAT",
+    description: "Practice sets and previous year papers for AFCAT preparation.",
+    image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b5",
+    title: "Agniveer Vayu / Army General Duty",
+    author: "Arihant Experts",
+    price: 320,
+    rating: 4.3,
+    category: "Agniveer",
+    description: "Complete study package for the Agniveer entry scheme.",
+    image: "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b6",
+    title: "Lucent's General Knowledge",
+    author: "Dr. Binay Karna",
+    price: 280,
+    rating: 4.7,
+    category: "GK",
+    description: "The ultimate compendium for General Knowledge and Current Affairs.",
+    image: "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b7",
+    title: "Objective General English",
+    author: "S.P. Bakshi",
+    price: 380,
+    rating: 4.6,
+    category: "English",
+    description: "Essential grammar and vocabulary builder for defence exams.",
+    image: "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?auto=format&fit=crop&q=80&w=600",
+  },
+  {
+    id: "b8",
+    title: "Quantitative Aptitude for Competitive Exams",
+    author: "R.S. Aggarwal",
+    price: 590,
+    rating: 4.8,
+    category: "Math",
+    description: "Extensive problem sets for mastering mathematics for CDS and AFCAT.",
+    image: "https://images.unsplash.com/photo-1633613286991-611fe299c4bc?auto=format&fit=crop&q=80&w=600",
+  },
+];
+
+export const quotes = [
+  {
+    text: "Either I will come back after hoisting the Tricolor, or I will come back wrapped in it, but I will be back for sure.",
+    author: "Captain Vikram Batra, PVC",
+  },
+  {
+    text: "If a man says he is not afraid of dying, he is either lying or he is a Gurkha.",
+    author: "Field Marshal Sam Manekshaw",
+  },
+  {
+    text: "When you go home, tell them of us and say, for your tomorrow, we gave our today.",
+    author: "Kohima War Cemetery Epitaph",
+  },
+  {
+    text: "Some goals are so worthy, it's glorious even to fail.",
+    author: "Captain Manoj Kumar Pandey, PVC",
+  },
+  {
+    text: "Do not lament the death of a warrior on the battlefield. Those who sacrifice their lives in the line of duty are honored in heaven.",
+    author: "Rig Veda",
+  }
+];
+
+export const dailyTips = [
+  {
+    title: "Physical Fitness",
+    content: "Start your day with a 5km run. The army demands endurance. Hydrate well and maintain a strict sleep schedule.",
+    icon: Target,
+  },
+  {
+    title: "Current Affairs",
+    content: "Read The Hindu or Indian Express daily. Focus on international relations, defence deals, and national security issues.",
+    icon: BookOpen,
+  },
+  {
+    title: "SSB Mindset",
+    content: "Develop Officer Like Qualities (OLQs). Be a team player, take initiative in group tasks, and communicate clearly and confidently.",
+    icon: Shield,
+  },
+  {
+    title: "Time Management",
+    content: "In exams like NDA and CDS, accuracy with speed is key. Practice mock tests with a timer to simulate exam pressure.",
+    icon: Crosshair,
+  }
+];
+
+export const timeline = [
+  {
+    stage: "Written Examination",
+    description: "Clear the NDA, CDS, or AFCAT written exam. Tests your knowledge in Mathematics, English, and General Knowledge.",
+    duration: "Day 1"
+  },
+  {
+    stage: "SSB Interview - Phase 1",
+    description: "Screening test consisting of Officer Intelligence Rating (OIR) and Picture Perception & Description Test (PP&DT).",
+    duration: "Day 1"
+  },
+  {
+    stage: "SSB Interview - Psychology Tests",
+    description: "TAT, WAT, SRT, and Self Description. Evaluates your subconscious mind and behavioral patterns.",
+    duration: "Day 2"
+  },
+  {
+    stage: "SSB Interview - GTO Tasks",
+    description: "Group Testing Officer tasks. Outdoor group activities to assess teamwork, leadership, and problem-solving skills.",
+    duration: "Day 3-4"
+  },
+  {
+    stage: "SSB Conference & Medicals",
+    description: "Final board conference followed by recommendation. Recommended candidates undergo rigorous medical examinations.",
+    duration: "Day 5+"
+  },
+  {
+    stage: "Merit List & Training",
+    description: "Final merit list based on written and SSB marks. Selected candidates join the academy (NDA/IMA/OTA) for training.",
+    duration: "Final"
+  }
+];
